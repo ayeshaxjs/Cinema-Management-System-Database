@@ -1,10 +1,9 @@
 # Cinema-Management-System-Database
-# Cinema Management System Database
 
-## Overview
+#
 This project was developed as part of the COMP213 Database Systems course. The goal was to design and implement a relational database for managing cinema operations, including movies, customers, bookings, screenings, and payments.
 
-## Features
+# Features
 - Movie management
 - Customer records
 - Ticket booking system
@@ -12,20 +11,20 @@ This project was developed as part of the COMP213 Database Systems course. The g
 - Payment tracking
 - Database relationships and constraints
 
-## Technologies Used
+# Technologies Used
 - SQL
 - Database Design
 - ER Diagrams
 - Database Normalization
 
-## Project Components
+# Project Components
 - Database Schema
 - ER Diagram
 - SQL Queries
 - Sample Data
 - Project Documentation
 
-## Learning Outcomes
+# Learning Outcomes
 Through this project, I gained practical experience in:
 - Relational database design
 - Database normalization
@@ -34,7 +33,7 @@ Through this project, I gained practical experience in:
 - Entity Relationship (ER) modeling
 - Data integrity and constraints
 
-## Author
+# Author
 Ayesha Ali
 BS Computer Science
 Forman Christian College University
